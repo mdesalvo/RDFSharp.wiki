@@ -20,5 +20,5 @@ RDFSharp has a modular API made up of four layers:
     + TBD: Create and execute _OWL-DL reasoners_ and materialize inferred RDF knowledge;
 
 ___
-RDFSharp is also available for download on [NuGet](http://www.nuget.org/packages?q=rdfsharp) and [Codeplex](http://rdfsharp.codeplex.com/) 
+RDFSharp is also available for download on [NuGet](http://www.nuget.org/packages?q=rdfsharp) and [Codeplex](http://rdfsharp.codeplex.com/)!
 ___
